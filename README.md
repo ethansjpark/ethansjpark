@@ -16,6 +16,7 @@ Now, I am
 - building [Polymic](https://github.com/polymic)
 
 I was working on
+- [freq-nav-sim2real](https://github.com/ethansjpark/freq-nav-sim2real)
 - [MEDi](https://github.com/2nd-Company/MEDi)
 
 
