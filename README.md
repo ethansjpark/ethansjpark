@@ -10,9 +10,8 @@ I'm interested in world models, vision models, agents, and early-stage investing
 
 I'm currently a rising senior at Emory University studying CS and Math. 
 Previously, I was a 
--  Software Engineering Intern at [Google](https://www.google.com/)
--  Software Development Engineer Intern at [AWS](https://aws.amazon.com/)
-
+-  Software Engineer Intern at [Google](https://www.google.com/), [AWS](https://aws.amazon.com/)
+  
 Now, I am  
 - building [Polymic](https://github.com/polymic)
 
