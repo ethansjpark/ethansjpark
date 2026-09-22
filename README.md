@@ -6,7 +6,7 @@ __👋 Hi, this is Ethan__
 ![C++](https://img.shields.io/badge/C++-black?logo=cplusplus&logoColor=FFF&style=flat-square)
 ![TypeScript](https://shields.io/badge/TypeScript-black?logo=TypeScript&logoColor=FFF&style=flat-square)
 
-I'm interested in world models, vision models, agents, and early-stage investing.
+I'm interested in world models, vision models, agents, safety, and early-stage investing.
 
 I'm currently a rising senior at Emory University studying CS and Math. 
 Previously, I was a 
