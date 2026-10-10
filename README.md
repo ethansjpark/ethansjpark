@@ -1,4 +1,4 @@
-__👋 Hi, this is Ethan__
+__Hi, this is Ethan__
 ---  
 ![Python](https://img.shields.io/badge/Python-black?logo=python&logoColor=FFF&style=flat-square)
 ![Go](https://img.shields.io/badge/Go-black?logo=go&logoColor=FFF&style=flat-square)
