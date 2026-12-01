@@ -1,10 +1,10 @@
 __Hi, this is Ethan__
 ---  
+![C++](https://img.shields.io/badge/C++-black?logo=cplusplus&logoColor=FFF&style=flat-square)
 ![Python](https://img.shields.io/badge/Python-black?logo=python&logoColor=FFF&style=flat-square)
 ![Go](https://img.shields.io/badge/Go-black?logo=go&logoColor=FFF&style=flat-square)
-![Java](https://img.shields.io/badge/Java-black?logo=openjdk&logoColor=FFF&style=flat-square)
-![C++](https://img.shields.io/badge/C++-black?logo=cplusplus&logoColor=FFF&style=flat-square)
 ![TypeScript](https://shields.io/badge/TypeScript-black?logo=TypeScript&logoColor=FFF&style=flat-square)
+![Java](https://img.shields.io/badge/Java-black?logo=openjdk&logoColor=FFF&style=flat-square)
 
 I'm interested in world models, vision models, agents, safety, and early-stage investing.
 
